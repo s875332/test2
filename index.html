@@ -39,6 +39,37 @@
         <p>未完成 <strong id="remaining-count">0</strong></p>
       </div>
 
+      <section class="focus-panel" aria-labelledby="focus-heading">
+        <div class="focus-heading-row">
+          <div>
+            <p class="focus-eyebrow">專注時間</p>
+            <h2 id="focus-heading">番茄鐘</h2>
+          </div>
+          <output class="timer-display" id="timer-display" aria-label="剩餘時間">25:00</output>
+        </div>
+
+        <label class="focus-label" for="focus-task-select">專注目標</label>
+        <select id="focus-task-select" class="focus-select">
+          <option value="">請選擇未完成事項</option>
+        </select>
+
+        <label class="test-mode-label" for="test-mode">
+          <input id="test-mode" type="checkbox">
+          <span>10 秒測試模式</span>
+        </label>
+
+        <p class="timer-status" id="timer-status" role="status" aria-live="polite">
+          選擇未完成事項後開始，預設 25 分鐘。
+        </p>
+
+        <div class="timer-actions">
+          <button class="timer-button timer-button-primary" id="start-timer" type="button">開始</button>
+          <button class="timer-button" id="pause-timer" type="button" disabled>暫停</button>
+          <button class="timer-button" id="resume-timer" type="button" disabled>繼續</button>
+          <button class="timer-button timer-button-subtle" id="reset-timer" type="button" disabled>重設</button>
+        </div>
+      </section>
+
       <ul class="task-list" id="task-list" aria-label="待辦事項清單"></ul>
       <p class="empty-state" id="empty-state">目前還沒有待辦事項，新增一件開始吧！</p>
     </section>

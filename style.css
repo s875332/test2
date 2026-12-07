@@ -157,6 +157,137 @@ h1 {
   background: #dfe3ed;
 }
 
+.focus-panel {
+  margin: 20px 0 7px;
+  padding: 20px;
+  border: 1px solid #e8ebf3;
+  border-radius: 14px;
+  background: #f9faff;
+}
+
+.focus-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.focus-eyebrow {
+  margin: 0 0 3px;
+  color: #777f91;
+  font-size: 0.76rem;
+}
+
+.focus-heading-row h2 {
+  margin: 0;
+  color: #30394f;
+  font-size: 1.15rem;
+}
+
+.timer-display {
+  color: #47599e;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(2rem, 8vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.focus-label {
+  display: block;
+  margin-bottom: 7px;
+  color: #50596d;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.focus-select {
+  width: 100%;
+  min-height: 43px;
+  padding: 9px 11px;
+  border: 1px solid #dfe3ed;
+  border-radius: 9px;
+  background: #fff;
+  color: #30394f;
+}
+
+.focus-select:focus-visible,
+.test-mode-label input:focus-visible {
+  outline: 3px solid rgba(89, 107, 179, 0.25);
+  outline-offset: 2px;
+}
+
+.focus-select:disabled {
+  background: #f1f2f6;
+  color: #777f91;
+}
+
+.test-mode-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 13px;
+  color: #555e72;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.test-mode-label input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #596bb3;
+}
+
+.timer-status {
+  min-height: 1.3em;
+  margin: 12px 0;
+  color: #6d7484;
+  font-size: 0.85rem;
+}
+
+.timer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.timer-button {
+  min-height: 38px;
+  padding: 8px 14px;
+  border: 1px solid #dfe3ed;
+  border-radius: 8px;
+  background: #fff;
+  color: #475066;
+  font-size: 0.87rem;
+  font-weight: 600;
+}
+
+.timer-button-primary {
+  border-color: #596bb3;
+  background: #596bb3;
+  color: #fff;
+}
+
+.timer-button-primary:hover:not(:disabled) {
+  border-color: #47599e;
+  background: #47599e;
+}
+
+.timer-button-subtle {
+  background: transparent;
+}
+
+.timer-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.timer-button:focus-visible {
+  outline: 3px solid rgba(89, 107, 179, 0.3);
+  outline-offset: 2px;
+}
+
 .task-list {
   display: grid;
   gap: 2px;
@@ -181,6 +312,12 @@ h1 {
   margin: 0;
   accent-color: #596bb3;
   cursor: pointer;
+}
+
+.task-check:disabled,
+.delete-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
 }
 
 .task-text {
@@ -257,6 +394,10 @@ h1 {
   .task-form input {
     padding: 12px 11px;
     font-size: 0.92rem;
+  }
+
+  .focus-panel {
+    padding: 17px 14px;
   }
 
   .add-button {
