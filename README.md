@@ -12,13 +12,13 @@
 ---
 
 【！重要！課前準備】
-1.安裝 Visual Studio Code 與 Git。
-2.註冊 GitHub 帳號 (可使用個人 Email，例如 Gmail。) 已有帳號者不需重新註冊。
-3.把學校提供的電子郵件帳號  (例如 sXXXXXXX@mail.yzu.edu.tw)   新增至 GitHub 帳號並完成 Email 驗證。
-4.申請 GitHub Education 學生資格：https://github.com/education/students
-5.若通過驗證，請依 GitHub 網站指示，啟用免費的 GitHub Copilot Student (審核需要時間，請盡早申請)。
-6.若尚未通過學生資格審核，請先啟用 GitHub Copilot Free，仍可參與工作坊實作。
-7.請在 VS Code 中登入 GitHub，確認 GitHub Copilot Chat 可以正常使用。
+1.安裝 Visual Studio Code 與 Git。  
+2.註冊 GitHub 帳號 (可使用個人 Email，例如 Gmail。) 已有帳號者不需重新註冊。  
+3.把學校提供的電子郵件帳號  (例如 sXXXXXXX@mail.yzu.edu.tw)   新增至 GitHub 帳號並完成 Email 驗證。  
+4.申請 GitHub Education 學生資格：https://github.com/education/students  
+5.若通過驗證，請依 GitHub 網站指示，啟用免費的 GitHub Copilot Student (審核需要時間，請盡早申請)。  
+6.若尚未通過學生資格審核，請先啟用 GitHub Copilot Free，仍可參與工作坊實作。  
+7.請在 VS Code 中登入 GitHub，確認 GitHub Copilot Chat 可以正常使用。  
 
 ---
 
