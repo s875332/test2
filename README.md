@@ -11,7 +11,7 @@
 
 ---
 
-【！重要！課前準備】
+【！重要！課前準備】  
 1.安裝 Visual Studio Code 與 Git。  
 2.註冊 GitHub 帳號 (可使用個人 Email，例如 Gmail。) 已有帳號者不需重新註冊。  
 3.把學校提供的電子郵件帳號  (例如 sXXXXXXX@mail.yzu.edu.tw)   新增至 GitHub 帳號並完成 Email 驗證。  
